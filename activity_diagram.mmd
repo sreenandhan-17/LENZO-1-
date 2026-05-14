@@ -1,0 +1,23 @@
+stateDiagram-v2
+    [*] --> LoginOrRegister
+    LoginOrRegister --> Dashboard : Authenticated
+    
+    state Dashboard {
+        [*] --> SelectInput
+        SelectInput --> CaptureCamera : Camera
+        SelectInput --> UploadGallery : Gallery
+        
+        CaptureCamera --> SelectCategory
+        UploadGallery --> SelectCategory
+        
+        SelectCategory --> SendToGemini : General/Nature/Books/Smart Notes
+        SendToGemini --> DisplayResult : Receive AI Analysis
+        DisplayResult --> SaveToFirestore : Auto-save record
+        SaveToFirestore --> [*]
+    }
+    
+    Dashboard --> History : View past scans
+    Dashboard --> Profile : Account settings
+    History --> Dashboard
+    Profile --> Dashboard
+    Profile --> [*] : Logout

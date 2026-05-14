@@ -1,0 +1,70 @@
+name: lenzo
+description: "LENZO - AI-Powered Visual Intelligence"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^3.13.0
+  firebase_auth: ^5.5.4
+  cloud_firestore: ^5.6.7
+  firebase_storage: ^12.4.4
+  google_sign_in: ^6.2.2
+
+  # Camera & Image
+  camera: ^0.11.1
+  image_picker: ^1.1.2
+  flutter_image_compress: ^2.3.0
+  image: ^4.5.3
+
+  # AI
+  google_generative_ai: ^0.4.7
+
+  # State Management
+  provider: ^6.1.5
+
+  # Local Storage
+  shared_preferences: ^2.5.3
+
+  # Charts
+  fl_chart: ^0.69.0
+
+  # UI & Animations
+  flutter_animate: ^4.5.2
+  lottie: ^3.3.1
+  google_fonts: ^6.2.1
+  shimmer: ^3.0.0
+  cached_network_image: ^3.4.1
+
+  # Utilities
+  flutter_dotenv: ^5.2.1
+  intl: ^0.19.0
+  uuid: ^4.5.1
+  path_provider: ^2.1.5
+  permission_handler: ^11.4.0
+  vibration: ^2.0.1
+
+  # Environment
+  flutter_secure_storage: ^9.2.4
+  flutter_tts: ^4.2.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  mockito: ^5.4.6
+  build_runner: ^2.4.14
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - assets/images/
+    - assets/animations/
+    - .env

@@ -1,0 +1,41 @@
+classDiagram
+    class User {
+        +String userID
+        +String email
+        +bool isDarkMode
+        +updatePreferences()
+    }
+    
+    class AuthManager {
+        +login(email, password)
+        +register(email, password)
+        +logout()
+        +getCurrentUser()
+    }
+    
+    class ScanRecord {
+        +String scanID
+        +String userID
+        +String imageUrl
+        +String category
+        +String resultText
+        +DateTime timestamp
+    }
+    
+    class ScannerService {
+        +String geminiApiKey
+        +captureImage()
+        +pickFromGallery()
+        +analyzeImage(image, category)
+    }
+    
+    class DatabaseService {
+        +saveScan(ScanRecord)
+        +List~ScanRecord~ getUserHistory(userID)
+        +deleteScan(scanID)
+    }
+    
+    User "1" --> "*" ScanRecord : has
+    AuthManager --> User : manages
+    ScannerService --> DatabaseService : utilizes
+    DatabaseService --> ScanRecord : manages
