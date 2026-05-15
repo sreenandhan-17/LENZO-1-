@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "35238741340",
+    "project_id": "lenzo-39796",
+    "storage_bucket": "lenzo-39796.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:35238741340:android:a1709889bce651994c6d99",
+        "android_client_info": {
+          "package_name": "com.lenzo.lenzo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "35238741340-7i8bkc0itta8sjtrq5foeoo0fjvggqtt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.lenzo.lenzo",
+            "certificate_hash": "f65a31ca4505e67c8cac8f0d8dfda78136cd66f2"
+          }
+        },
+        {
+          "client_id": "35238741340-q86mnrimds218ut5khr5dv79229dp5aj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGm01rg2HMoaaSJtipwkUzjxMHpIHSL5g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "35238741340-q86mnrimds218ut5khr5dv79229dp5aj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

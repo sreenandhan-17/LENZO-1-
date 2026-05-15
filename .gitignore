@@ -1,0 +1,46 @@
+# Dart/Flutter specific
+.dart_tool/
+.packages
+.pub
+flutter-driver.log
+flutter_test_*.log
+# Generated files
+*.gen.dart
+# Build artifacts
+/build/
+# Android specific
+android/.gradle/
+android/app/build/
+android/app/*/src/main/assets/*
+android/app/*/src/main/res/drawable-*/
+android/app/*/src/main/res/mipmap-*/
+android/app/*/src/main/res/raw/*
+android/.gradle-local/
+android/app/.*/captures/
+android/app/.*/gradle/
+android/app/.*/build/
+# iOS specific
+Pods/
+Podfile.lock
+# Web specific
+web/.dart_tool/
+web/build/
+web/flutter_bootstrap.js
+web/manifest.json
+# IDE specific
+.idea/
+*.iml
+*.iws
+*.ipr
+*.sublime-workspace
+*.sublime-project
+# Log files
+*.log
+# Environment variables
+.env*
+# Gradle wrapper
+gradle/wrapper/gradle-wrapper.jar
+.gradle/
+# Local gradle cache (can cause path length issues on Windows)
+**/.gradle/
+**/gradle/
